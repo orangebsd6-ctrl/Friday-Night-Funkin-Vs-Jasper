@@ -1,0 +1,61 @@
+name: Jasper iOS IPA
+run-name: jasper-team unsigned iOS build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'ios-build/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jasper-ios-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  unsigned-ipa:
+    runs-on: macos-15-intel
+    timeout-minutes: 90
+    env:
+      HXCPP_COMPILE_THREADS: '6'
+    steps:
+      - name: Check out Jasper
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          lfs: true
+          persist-credentials: false
+
+      - name: Set up Haxe
+        uses: krdlab/setup-haxe@v1
+        with:
+          haxe-version: '4.3.7'
+
+      - name: Install Jasper's iOS dependencies
+        shell: bash
+        run: bash tools/ios/setup.sh
+
+      - name: Compile and package the unsigned device app
+        shell: bash
+        run: bash tools/ios/build.sh
+
+      - name: Save unsigned IPA
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: jasper-team-ios-unsigned
+          path: |
+            export/ios-artifacts/*.ipa
+            export/ios-artifacts/*.json
+            export/ios-artifacts/README-UNSIGNED.txt
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Save build logs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: jasper-ios-build-logs
+          path: export/ios-artifacts/*.log
+          if-no-files-found: ignore
+          retention-days: 7

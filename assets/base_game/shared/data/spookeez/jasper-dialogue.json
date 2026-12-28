@@ -1,0 +1,40 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Skid & Pump",
+			"text": "IT'S SPOOKY MONTH!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Beep!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Oh, hell yeah. Tiny skeleton. Tiny pumpkin. Extremely normal evening.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Skid & Pump",
+			"text": "Do you do the spooky dance?",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Bop bop!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "He dances like his shoes are loading separately, but he's trying.",
+			"speed": 0.028
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Mommy Mearest",
+			"text": "Now for the part that leaves a mark.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "On the song, right?",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Mommy Mearest",
+			"text": "Keep up and you won't have to find out.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Bop!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "That's my guy. Zero fear. Questionable balance.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Mommy Mearest",
+			"text": "Show me that wasn't beginner's luck.",
+			"speed": 0.028
+		}
+	]
+}

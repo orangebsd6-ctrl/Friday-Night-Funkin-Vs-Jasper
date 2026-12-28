@@ -1,0 +1,34 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Darnell",
+			"text": "You keep covering for him. We keep eating the bill.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Pico",
+			"text": "You gonna put that on a beat, or just keep whining?",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Nene",
+			"text": "Both. He's talented.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Darnell",
+			"text": "Keep running your mouth, man.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Pico",
+			"text": "You first.",
+			"speed": 0.028
+		}
+	]
+}

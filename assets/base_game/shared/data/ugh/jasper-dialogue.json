@@ -1,0 +1,34 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Tankman",
+			"text": "You done beeping? Good. Try doing it on the damn beat.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Beep!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "He says he's ready.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Tankman",
+			"text": "Great. A translator. Now I can be disappointed in two languages.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Bop beep!",
+			"speed": 0.028
+		}
+	]
+}

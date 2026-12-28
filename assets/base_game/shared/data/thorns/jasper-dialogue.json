@@ -1,0 +1,52 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Spirit",
+			"text": "Real people. And HIS daughter, of all people.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "...Dad?",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Spirit",
+			"text": "Your father trapped me in this damn game. Me, and the others.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Beep?",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Spirit",
+			"text": "I'll beat you. You'll take my place. And I'll finally get out.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "So that's a threat. Not a weird side quest.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Spirit",
+			"text": "Those bodies won't be yours for much longer.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Babe. Win this one. Seriously.",
+			"speed": 0.028
+		}
+	]
+}

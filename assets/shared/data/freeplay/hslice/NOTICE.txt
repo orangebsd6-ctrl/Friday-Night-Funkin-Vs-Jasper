@@ -1,0 +1,9 @@
+H-Slice+JS Freeplay port for JASPER Engine
+Source: https://github.com/Kentagon69/H-Slice-JS
+Revision: 56c0b16e5c2abea497616c5fc7010ccd4d316913
+
+Freeplay implementation: HRK.EXEX, mikolka, P-Slice contributors.
+Original Freeplay artwork, animation and design: Funkin Crew and contributors.
+H-Slice+JS is distributed under Apache License 2.0; see LICENSE.txt.
+Original asset rights and upstream attribution are retained.
+JS Engine reference: https://github.com/JordanSantiagoYT/FNF-JS-Engine

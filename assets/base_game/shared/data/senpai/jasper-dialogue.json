@@ -1,0 +1,40 @@
+{
+	"dialogue": [
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "We are inside the dating game. Huh. Everything's crunchy.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Senpai",
+			"text": "A lovely visitor. Perhaps a song will win your heart.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "I'm here with my boyfriend.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Beep bo bop.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Senpai",
+			"text": "Then a little competition between gentlemen.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Sure. Because asking ME would be completely ridiculous.",
+			"speed": 0.028
+		}
+	]
+}

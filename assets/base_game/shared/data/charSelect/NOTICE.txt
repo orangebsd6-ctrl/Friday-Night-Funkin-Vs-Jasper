@@ -1,0 +1,9 @@
+JASPER character selection, adapted from H-Slice+JS / P-Slice.
+Source: https://github.com/Kentagon69/H-Slice-JS
+Revision: 56c0b16e5c2abea497616c5fc7010ccd4d316913
+Layout reference: source/mikolka/vslice/charSelect/CharSelectSubState.hx
+Implementation adapted for Jasper PlayerRoster and FlxAnimate; original engine code retained under Apache 2.0.
+H-Slice / P-Slice contributors: HRK.EXEX, mikolka and contributors.
+V-Slice character selection design, artwork, animation and audio: The Funkin' Crew Inc. and contributors.
+Assets copied from the locally installed Friday Night Funkin' build. Original asset rights retained.
+Funkin assets license: https://github.com/FunkinCrew/funkin.assets/blob/main/LICENSE.md

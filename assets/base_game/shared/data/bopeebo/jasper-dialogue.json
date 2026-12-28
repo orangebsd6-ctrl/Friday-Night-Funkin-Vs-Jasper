@@ -1,0 +1,40 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest",
+			"text": "So. You're the little blue problem my daughter keeps bringing home.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Beep!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Dad. That's his hair. You can stop looking for the off switch.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest",
+			"text": "I sold out shows before this runt could hold a microphone.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Bop beep.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest",
+			"text": "Cute. Let's find out if there's a voice under that stupid hat.",
+			"speed": 0.028
+		}
+	]
+}

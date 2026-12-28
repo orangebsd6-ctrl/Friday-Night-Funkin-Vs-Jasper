@@ -1,0 +1,40 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Darnell",
+			"text": "You let that kid walk. Dearest stiffed ALL of us.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Pico",
+			"text": "I know what I did.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Nene",
+			"text": "Then quit acting like we're here for a damn karaoke night.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Darnell",
+			"text": "You think we're just gonna forget about it?",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Pico",
+			"text": "No. I think you're gonna make a lot of noise first.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Nene",
+			"text": "Oh, he's definitely getting hit.",
+			"speed": 0.028
+		}
+	]
+}

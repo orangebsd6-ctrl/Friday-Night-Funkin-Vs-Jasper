@@ -1,0 +1,34 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Mommy Mearest",
+			"text": "Oh, you can keep a rhythm. How inconvenient for your father.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "You could tell him you like him.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Mommy Mearest",
+			"text": "And miss that look on his face? Absolutely not.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Beep boop.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Mommy Mearest",
+			"text": "Eyes up, sweetheart. The dancers aren't here to catch you.",
+			"speed": 0.028
+		}
+	]
+}

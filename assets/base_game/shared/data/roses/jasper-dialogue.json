@@ -1,0 +1,34 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Senpai",
+			"text": "You little punk. Wipe that smug look off your face.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Bop beep.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Wow. One loss and the pretty-boy act exploded.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Senpai",
+			"text": "Shut up. This time I'm not playing nice.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "It's a dating game, dude. You're getting dumped by the concept of rhythm.",
+			"speed": 0.028
+		}
+	]
+}

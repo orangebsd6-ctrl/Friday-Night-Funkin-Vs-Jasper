@@ -1,0 +1,40 @@
+{
+	"dialogue": [
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "We came here for Christmas shopping.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest & Mommy Mearest",
+			"text": "And now we have an audience.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Beep?",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Dad, put Santa back when you're done.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest & Mommy Mearest",
+			"text": "He can wait. We're doing a duet.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Mall security really picked a hell of a day to stop giving a crap.",
+			"speed": 0.028
+		}
+	]
+}

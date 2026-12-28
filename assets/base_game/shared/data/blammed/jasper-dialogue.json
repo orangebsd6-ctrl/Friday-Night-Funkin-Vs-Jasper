@@ -1,0 +1,34 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Pico",
+			"text": "Last round. Don't go soft on me.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "BEEP!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "You brought a gun and he's still more worried about the high score.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Pico",
+			"text": "Yeah. Sounds like him.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Bop beep!",
+			"speed": 0.028
+		}
+	]
+}

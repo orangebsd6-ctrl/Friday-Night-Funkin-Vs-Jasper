@@ -1,0 +1,34 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest & Mommy Mearest",
+			"text": "One more. A little family entertainment.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Most families just argue over dinner.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Bop beep!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest & Mommy Mearest",
+			"text": "Don't get comfortable, boy.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "He won't. There are two angry demons and a shopping-mall Santa staring at him.",
+			"speed": 0.028
+		}
+	]
+}

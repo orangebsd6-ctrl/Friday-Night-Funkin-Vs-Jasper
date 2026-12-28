@@ -1,0 +1,34 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Tankman",
+			"text": "You're still here. Shit. Guess we're doing another one.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Bep!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "You say that like you didn't bring a microphone to a battlefield.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Tankman",
+			"text": "Morale equipment. Very official. Shut up.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Beep boop!",
+			"speed": 0.028
+		}
+	]
+}

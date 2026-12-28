@@ -1,0 +1,34 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Darnell",
+			"text": "Heads up.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Pico",
+			"text": "I can see the damn cans.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Nene",
+			"text": "Then quit making it look difficult.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Darnell",
+			"text": "Let's see how long you can keep that up.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Pico",
+			"text": "Longer than your lighter.",
+			"speed": 0.028
+		}
+	]
+}

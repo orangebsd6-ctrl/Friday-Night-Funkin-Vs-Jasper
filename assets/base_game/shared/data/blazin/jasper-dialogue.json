@@ -1,0 +1,34 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Darnell",
+			"text": "No more cans.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Pico",
+			"text": "No more bullets.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Nene",
+			"text": "Finally. Settle this without blowing up my damn speakers.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Darnell",
+			"text": "Come on, then.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Pico",
+			"text": "Yeah. Come on.",
+			"speed": 0.028
+		}
+	]
+}

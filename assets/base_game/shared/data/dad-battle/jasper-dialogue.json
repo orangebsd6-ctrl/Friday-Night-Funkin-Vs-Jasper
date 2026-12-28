@@ -1,0 +1,40 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest",
+			"text": "All right. Warm-up's over.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "You said that two songs ago.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest",
+			"text": "This time I mean it.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Bep!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest",
+			"text": "Wipe that grin off your face and sing. You're not impressing me with four damn syllables.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "He only needed one to impress me.",
+			"speed": 0.028
+		}
+	]
+}

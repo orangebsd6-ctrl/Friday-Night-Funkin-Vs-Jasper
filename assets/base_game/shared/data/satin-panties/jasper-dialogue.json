@@ -1,0 +1,34 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Mommy Mearest",
+			"text": "So this is the boy who upset your father.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Mom, we're on top of a moving car.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Mommy Mearest",
+			"text": "A limousine, darling. If we're making bad decisions, we're doing it properly.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Beep!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Mommy Mearest",
+			"text": "He's enthusiastic. Let's see if he's any good.",
+			"speed": 0.028
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	"dialogue": [
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Huh. The lemon has teeth.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Monster",
+			"text": "You two look good enough to eat.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Bep?",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Pretty sure he means that literally. Don't give him an encore.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Monster",
+			"text": "Stay for a song. I'm getting hungry.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Cool. We're being threatened by produce. Kick his ass, babe.",
+			"speed": 0.028
+		}
+	]
+}

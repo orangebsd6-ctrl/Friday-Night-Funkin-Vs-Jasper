@@ -1,0 +1,34 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Tankman",
+			"text": "Oh, great. Your orange buddy's here too.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Pico",
+			"text": "Keep singing. I've got these idiots.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "BEEP!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Tankman",
+			"text": "Can ONE thing go right without turning into a damn music video?",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Pico",
+			"text": "Apparently not. Move.",
+			"speed": 0.028
+		}
+	]
+}

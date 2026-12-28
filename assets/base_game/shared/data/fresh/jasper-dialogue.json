@@ -1,0 +1,34 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest",
+			"text": "One song. Don't start acting like you're on the damn poster.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "You put your face on the curtains, Dad. Maybe let him have one thing.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest",
+			"text": "Those are custom.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Beep boop!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Daddy Dearest",
+			"text": "Fine. Keep up. This one's got a little more bite.",
+			"speed": 0.028
+		}
+	]
+}

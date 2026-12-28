@@ -1,0 +1,40 @@
+{
+	"dialogue": [
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "...Okay. That's a different kind of Christmas disaster.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Monster",
+			"text": "There you are. I saved the best part for you.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Beep!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Babe. The creepy lemon is back. This is not a request for carols.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Monster",
+			"text": "Let's make this a night to remember.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Sing first. Panic later. That's worked disgustingly well so far.",
+			"speed": 0.028
+		}
+	]
+}

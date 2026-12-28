@@ -1,0 +1,40 @@
+{
+	"dialogue": [
+		{
+			"speaker": "dad",
+			"name": "Pico",
+			"text": "Dearest sent me after you. Should've known the stupid hat was yours.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Beep?!",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Pico",
+			"text": "Relax. I'm using the mic.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "gf",
+			"name": "Girlfriend",
+			"text": "Wait, you two know each other?",
+			"speed": 0.028
+		},
+		{
+			"speaker": "bf",
+			"name": "Boyfriend",
+			"text": "Bop beep.",
+			"speed": 0.028
+		},
+		{
+			"speaker": "dad",
+			"name": "Pico",
+			"text": "Yeah. And apparently his taste in trouble hasn't changed.",
+			"speed": 0.028
+		}
+	]
+}

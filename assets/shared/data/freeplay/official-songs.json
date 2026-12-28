@@ -1,0 +1,249 @@
+{
+  "2hot": {
+    "bpm": 182,
+    "album": "volume3",
+    "ratings": {
+      "easy": 3,
+      "normal": 4,
+      "hard": 5
+    }
+  },
+  "blammed": {
+    "bpm": 165,
+    "album": "volume1",
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 3
+    }
+  },
+  "blazin": {
+    "bpm": 180,
+    "album": "volume3",
+    "ratings": {
+      "easy": 3,
+      "normal": 4,
+      "hard": 5
+    }
+  },
+  "bopeebo": {
+    "bpm": 100,
+    "album": "volume1",
+    "ratings": {
+      "easy": 1,
+      "normal": 1,
+      "hard": 2
+    }
+  },
+  "cocoa": {
+    "bpm": 100,
+    "album": "volume1",
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 2
+    }
+  },
+  "dadbattle": {
+    "bpm": 180,
+    "album": "volume1",
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 3
+    }
+  },
+  "darnell-can-cutscene": {
+    "bpm": 168,
+    "album": null
+  },
+  "darnell": {
+    "bpm": 155,
+    "album": "volume3",
+    "ratings": {
+      "easy": 2,
+      "normal": 3,
+      "hard": 4
+    }
+  },
+  "eggnog": {
+    "bpm": 150,
+    "album": "volume1",
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 3
+    }
+  },
+  "fresh": {
+    "bpm": 120,
+    "album": "volume1",
+    "ratings": {
+      "easy": 1,
+      "normal": 1,
+      "hard": 2
+    }
+  },
+  "guns": {
+    "bpm": 185,
+    "album": "volume2",
+    "ratings": {
+      "easy": 3,
+      "normal": 4,
+      "hard": 5
+    }
+  },
+  "high": {
+    "bpm": 125,
+    "album": "volume1",
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 3
+    }
+  },
+  "lit-up": {
+    "bpm": 176,
+    "album": "volume3",
+    "ratings": {
+      "easy": 2,
+      "normal": 3,
+      "hard": 4
+    }
+  },
+  "milf": {
+    "bpm": 180,
+    "album": "volume1",
+    "ratings": {
+      "easy": 2,
+      "normal": 3,
+      "hard": 4
+    }
+  },
+  "monster": {
+    "bpm": 95,
+    "album": "volume2",
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 2
+    }
+  },
+  "philly-nice": {
+    "bpm": 175,
+    "album": "volume1",
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 3
+    }
+  },
+  "pico": {
+    "bpm": 150,
+    "album": "volume1",
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 2
+    }
+  },
+  "roses": {
+    "bpm": 120,
+    "album": "volume2",
+    "ratings": {
+      "easy": 2,
+      "normal": 3,
+      "hard": 4
+    }
+  },
+  "satin-panties": {
+    "bpm": 110,
+    "album": "volume1",
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 2
+    }
+  },
+  "senpai": {
+    "bpm": 144,
+    "album": "volume2",
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 3
+    }
+  },
+  "south": {
+    "bpm": 165,
+    "album": "volume1",
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 2
+    }
+  },
+  "spaghetti": {
+    "bpm": 111.5,
+    "album": "spaghetti",
+    "ratings": {
+      "easy": 2,
+      "normal": 3,
+      "hard": 5
+    }
+  },
+  "spookeez": {
+    "bpm": 150,
+    "album": "volume1",
+    "ratings": {
+      "easy": 1,
+      "normal": 1,
+      "hard": 2
+    }
+  },
+  "stress": {
+    "bpm": 178,
+    "album": "volume2",
+    "ratings": {
+      "easy": 3,
+      "normal": 4,
+      "hard": 5
+    }
+  },
+  "thorns": {
+    "bpm": 190,
+    "album": "volume2",
+    "ratings": {
+      "easy": 2,
+      "normal": 3,
+      "hard": 4
+    }
+  },
+  "tutorial": {
+    "bpm": 100,
+    "album": "volume1",
+    "ratings": {
+      "easy": 0,
+      "normal": 0,
+      "hard": 1
+    }
+  },
+  "ugh": {
+    "bpm": 160,
+    "album": "volume2",
+    "ratings": {
+      "easy": 2,
+      "normal": 3,
+      "hard": 4
+    }
+  },
+  "winter-horrorland": {
+    "bpm": 159,
+    "album": "volume2",
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 2
+    }
+  }
+}
