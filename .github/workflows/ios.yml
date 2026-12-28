@@ -29,9 +29,7 @@ jobs:
 
       - name: Install Neko runtime
         shell: bash
-        env:
-          HOMEBREW_NO_AUTO_UPDATE: '1'
-        run: brew install neko
+        run: bash tools/ios/install-neko.sh
 
       - name: Set up Haxe
         uses: krdlab/setup-haxe@v1
