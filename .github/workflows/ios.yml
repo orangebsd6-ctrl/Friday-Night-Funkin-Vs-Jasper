@@ -27,6 +27,12 @@ jobs:
           lfs: true
           persist-credentials: false
 
+      - name: Install Neko runtime
+        shell: bash
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: '1'
+        run: brew install neko
+
       - name: Set up Haxe
         uses: krdlab/setup-haxe@v1
         with:
